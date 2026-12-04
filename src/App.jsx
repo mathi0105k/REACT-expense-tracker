@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useReducer, useState } from "react";
-import BalanceSummary from "./components/BalanceSummary.jsx";
-import TransactionForm from "./components/TransactionForm.jsx";
-import Filters from "./components/Filters.jsx";
-import TransactionList from "./components/TransactionList.jsx";
-import CategoryChart from "./components/CategoryChart.jsx";
+import BalanceSummary from "./componets//BalanceSummary.jsx";
+import TransactionForm from "./componets//TransactionForm.jsx";
+import Filters from "./componets//Filters.jsx";
+import TransactionList from "./componets//TransactionList.jsx";
+import CategoryChart from "./componets//CategoryChart.jsx";
 import {
   CATEGORIES,
   INITIAL_TRANSACTIONS,
   transactionReducer,
-} from "./reducers/transactionReducer.js";
+} from "./reducer/transactionReducer.js";
 
 const STORAGE_KEY = "react_expense_tracker_transactions";
 
